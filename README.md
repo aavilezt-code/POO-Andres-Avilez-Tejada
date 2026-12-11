@@ -46,6 +46,13 @@ Este repositorio contiene las actividades prácticas del curso de **Programació
 - Ejercicios 6.4, 6.5, 6.6, 6.7 y 6.8 con interfaz gráfica en Java Swing
 - Validación de datos de entrada y lectura de archivos de texto mediante flujos (`java.io`)
 
+### Actividad 6 (20%)
+**Interfaz Gráfica y Archivos de Texto (CRUD)**
+
+- Implementación de formulario en Java Swing con operaciones **Create, Read, Update y Delete**
+- Persistencia de contactos en archivo de texto (`friendsContact.txt`) mediante `File` y `RandomAccessFile`
+- Diseño de diagramas UML (Clases y Casos de Uso)
+
 ## Estructura del repositorio
 
 Cada actividad tiene su propia carpeta con su README.md específico y código fuente:
@@ -55,6 +62,7 @@ Cada actividad tiene su propia carpeta con su README.md específico y código fu
 - [**Actividad 3**](src/Activity3)
 - [**Actividad 4**](src/Activity4)
 - [**Actividad 5**](src/Activity5)
+- [**Actividad 6**](src/Activity6)
 
 ## Requisitos
 
