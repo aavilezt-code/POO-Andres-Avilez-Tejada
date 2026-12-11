@@ -36,8 +36,12 @@ Este repositorio contiene las actividades prácticas del curso de **Programació
 - Ejercicio 8.2 y 8.3 (Notas de estudiantes y Figuras geométricas)
 - Diseño de diagramas UML (Clases, Objetos y Casos de Uso)
 
-### Actividad 4
-*(Mantener la descripción actual de tu repositorio para la Actividad 4)*
+### Actividad 4 (20%)
+**Herencia, Polimorfismo y Clases Abstractas**
+
+- Herencia, paquetes y sobrescritura de métodos (`CuentaBancaria` e `Inmuebles`)
+- Polimorfismo y jerarquías de clases (`Universidad`)
+- Clases y métodos abstractos (`Animales` y `CarreraCiclistica`)
 
 ### Actividad 5 (20%)
 **Excepciones, Validación de Campos y Lectura de Archivos con Interfaz Gráfica**
